@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+  <link rel="stylesheet" href="./students.css">
+    <title>Students</title>
+</head>
+<body>
+  
+  <div class="nn1">
+
+
+    <div class="dashboard">
+      <div class="dashboard-profile">
+        <img style="width: 50px; height: 50px; border-radius: 30px;" class="photo-profile" src="./img/ea21e159b04a9bd139fa644ac1f73366a8088a58.png" alt="img" />
+        <p style="margin-left: -20px;" class="user-name">@user0234850</p>
+        <div class="line"></div>
+
+        <div class="controll-l">
+          <div class="first-dash">
+            <i class="fa-solid fa-house fa-lg" style="color: #ffffff"></i>
+            <h4>Products</h4>
+          </div>
+
+          <div class="first-dash">
+            <i class="fa-solid fa-house fa-lg" style="color: #ffffff"></i>
+            <h4>Teachers</h4>
+          </div>
+
+          <div class="first-dash">
+            <i
+              class="fa-solid fa-graduation-cap fa-lg"
+              style="color: #ffffff"
+            ></i>
+            <h4>Students</h4>
+          </div>
+
+
+        </div>
+      </div>
+      
+      <div class="box-en">
+
+      
+        <div style="margin-left: 200px;" class="box-teach">
+          <div style="display: flex; align-items: center; justify-content: space-between;" class="controll-h-btn">
+            <h3>Students</h3>
+            <button id="add-teacher-btn">Add Student</button>
+          </div>
+        
+          <table class="teachers-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>First name</th>
+                <th>Last name</th>
+                <th>Email</th>
+                <th>Grade</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody class="teachers-list"></tbody>
+          </table>
+        </div>
+        
+        <div id="teacherModal" class="modal">
+          <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3 id="modalTitle">Add Student</h3>
+            <form id="teacherForm">
+              <input type="text" id="firstName" placeholder="First name" required />
+              <input type="text" id="lastName" placeholder="Last name" required />
+              <input type="email" id="email" placeholder="Gmail" required />
+              <input type="number" id="grade" placeholder="Grade" required />
+              <button type="submit">Save</button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+      
+
+  </div>
+
+
+
+
+
+    <script src="./students.js"></script>
+</body>
+</html>
